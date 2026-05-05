@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crear cuenta — FixNow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body style="background:var(--gray-50); min-height:100vh; display:flex; flex-direction:column;">
+  <nav class="nav">
+    <a href="../index.html" class="logo">Fix<span>Now</span></a>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-ghost">Ya tengo cuenta</a>
+    </div>
+  </nav>
+
+  <div style="flex:1; display:flex; align-items:center; justify-content:center; padding:3rem 1rem;">
+    <div class="form-card" style="max-width:520px;">
+      <h2>Crea tu cuenta</h2>
+      <p>Gratis y sin compromiso. Empieza en 1 minuto.</p>
+
+      <!-- Selector tipo de cuenta -->
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.75rem; margin-bottom:1.75rem;">
+        <div class="tipo-btn active" onclick="selectTipo(this)" style="border:2px solid var(--accent); border-radius:10px; padding:1rem; text-align:center; cursor:pointer; background:#fff7ed;">
+          <div style="font-size:1.5rem;">🏠</div>
+          <strong style="font-size:0.9rem;">Soy cliente</strong>
+          <p style="font-size:0.78rem; color:var(--gray-500); margin-top:0.2rem;">Busco profesionales</p>
+        </div>
+        <div class="tipo-btn" onclick="selectTipo(this)" style="border:2px solid var(--gray-200); border-radius:10px; padding:1rem; text-align:center; cursor:pointer;">
+          <div style="font-size:1.5rem;">🔧</div>
+          <strong style="font-size:0.9rem;">Soy profesional</strong>
+          <p style="font-size:0.78rem; color:var(--gray-500); margin-top:0.2rem;">Ofrezco mis servicios</p>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Nombre completo</label>
+        <input type="text" placeholder="Juan García" />
+      </div>
+      <div class="form-group">
+        <label>Correo electrónico</label>
+        <input type="email" placeholder="tu@email.com" />
+      </div>
+      <div class="form-group">
+        <label>Contraseña</label>
+        <input type="password" placeholder="Mínimo 8 caracteres" />
+      </div>
+      <div class="form-group">
+        <label>Teléfono</label>
+        <input type="tel" placeholder="+34 600 000 000" />
+      </div>
+
+      <p style="font-size:0.8rem; color:var(--gray-500); margin-bottom:1.25rem;">
+        Al registrarte aceptas nuestros <a href="#" style="color:var(--accent);">Términos de uso</a> y <a href="#" style="color:var(--accent);">Política de privacidad</a>.
+      </p>
+
+      <button class="btn-primary btn-full">Crear cuenta gratis →</button>
+
+      <div class="form-footer">
+        ¿Ya tienes cuenta? <a href="login.html">Entra aquí</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/main.js"></script>
+  <script>
+    function selectTipo(el) {
+      document.querySelectorAll('.tipo-btn').forEach(b => {
+        b.style.borderColor = 'var(--gray-200)';
+        b.style.background = '';
+      });
+      el.style.borderColor = 'var(--accent)';
+      el.style.background = '#fff7ed';
+    }
+  </script>
+</body>
+</html>

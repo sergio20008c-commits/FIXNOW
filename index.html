@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FixNow — Profesionales a domicilio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="index.html" class="logo">Fix<span>Now</span></a>
+    <div class="nav-links">
+      <a href="pages/servicios.html">Servicios</a>
+      <a href="pages/como-funciona.html">Cómo funciona</a>
+      <a href="pages/profesionales.html">Soy profesional</a>
+    </div>
+    <div class="nav-actions">
+      <a href="pages/login.html" class="btn-ghost">Entrar</a>
+      <a href="pages/registro.html" class="btn-primary">Empieza gratis</a>
+    </div>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">⚡ Más de 500 profesionales verificados</div>
+    <h1>El profesional que<br /><span class="highlight">necesitas hoy,</span><br />en tu puerta.</h1>
+    <p class="hero-sub">Electricistas, fontaneros, informáticos, constructores… Encuentra al experto adecuado en minutos y olvídate de los problemas.</p>
+
+    <div class="search-bar">
+      <select id="categoria">
+        <option value="">¿Qué necesitas?</option>
+        <option>⚡ Electricista</option>
+        <option>🔧 Fontanero</option>
+        <option>🏗️ Constructor</option>
+        <option>💻 Informático</option>
+        <option>🎨 Pintor</option>
+        <option>🔒 Cerrajero</option>
+        <option>🌿 Jardinero</option>
+        <option>🧹 Limpieza</option>
+      </select>
+      <input type="text" placeholder="Tu dirección o código postal" />
+      <button class="btn-search" onclick="window.location.href='pages/buscar.html'">Buscar →</button>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat"><strong>+500</strong><span>Profesionales</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>4.9★</strong><span>Valoración media</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>30min</strong><span>Respuesta media</span></div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section services-section">
+    <div class="section-label">SERVICIOS</div>
+    <h2>Todo lo que tu hogar<br />puede necesitar</h2>
+
+    <div class="services-grid">
+      <a href="pages/buscar.html?cat=electricista" class="service-card">
+        <div class="service-icon">⚡</div>
+        <h3>Electricista</h3>
+        <p>Instalaciones, averías, cuadros eléctricos</p>
+        <span class="service-price">Desde 35€/h</span>
+      </a>
+      <a href="pages/buscar.html?cat=fontanero" class="service-card featured">
+        <div class="service-badge">Popular</div>
+        <div class="service-icon">🔧</div>
+        <h3>Fontanero</h3>
+        <p>Fugas, instalaciones, calderas</p>
+        <span class="service-price">Desde 40€/h</span>
+      </a>
+      <a href="pages/buscar.html?cat=constructor" class="service-card">
+        <div class="service-icon">🏗️</div>
+        <h3>Constructor</h3>
+        <p>Reformas, albañilería, escayola</p>
+        <span class="service-price">Desde 30€/h</span>
+      </a>
+      <a href="pages/buscar.html?cat=informatico" class="service-card">
+        <div class="service-icon">💻</div>
+        <h3>Informático</h3>
+        <p>Reparación, virus, configuración</p>
+        <span class="service-price">Desde 45€/h</span>
+      </a>
+      <a href="pages/buscar.html?cat=pintor" class="service-card">
+        <div class="service-icon">🎨</div>
+        <h3>Pintor</h3>
+        <p>Interiores, exteriores, gotelé</p>
+        <span class="service-price">Desde 25€/h</span>
+      </a>
+      <a href="pages/buscar.html?cat=cerrajero" class="service-card">
+        <div class="service-icon">🔒</div>
+        <h3>Cerrajero</h3>
+        <p>Aperturas de urgencia 24h</p>
+        <span class="service-price">Desde 50€</span>
+      </a>
+      <a href="pages/buscar.html?cat=jardinero" class="service-card">
+        <div class="service-icon">🌿</div>
+        <h3>Jardinero</h3>
+        <p>Poda, mantenimiento, diseño</p>
+        <span class="service-price">Desde 20€/h</span>
+      </a>
+      <a href="pages/servicios.html" class="service-card more-card">
+        <div class="service-icon">➕</div>
+        <h3>Ver todos</h3>
+        <p>Más de 20 categorías disponibles</p>
+        <span class="service-price">Explorar →</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- CÓMO FUNCIONA -->
+  <section class="section how-section">
+    <div class="section-label">PROCESO</div>
+    <h2>Tres pasos y listo</h2>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Describe tu problema</h3>
+        <p>Cuéntanos qué necesitas y dónde estás. Sin complicaciones.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>Elige tu profesional</h3>
+        <p>Recibe ofertas de profesionales verificados con valoraciones reales.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>Paga seguro</h3>
+        <p>El pago queda retenido hasta que confirmes que el trabajo está bien hecho.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARA PROFESIONALES -->
+  <section class="section pro-section">
+    <div class="pro-content">
+      <div class="section-label">PROFESIONALES</div>
+      <h2>¿Trabajas por tu cuenta?<br />Gana más con FixNow</h2>
+      <p>Únete a nuestra red de profesionales verificados y recibe solicitudes de clientes cerca de ti. Tú decides cuándo trabajas y cuánto cobras.</p>
+      <ul class="pro-benefits">
+        <li>✓ Sin cuota mensual — solo comisión cuando trabajas</li>
+        <li>✓ Pagos garantizados y seguros</li>
+        <li>✓ Gestiona tu agenda desde la app</li>
+        <li>✓ Crece con reseñas verificadas</li>
+      </ul>
+      <a href="pages/profesionales.html" class="btn-primary">Únete como profesional →</a>
+    </div>
+    <div class="pro-image">
+      <div class="pro-card">
+        <div class="pro-avatar">JM</div>
+        <div class="pro-info">
+          <strong>José M. — Electricista</strong>
+          <span>⭐⭐⭐⭐⭐ 127 trabajos</span>
+          <em>"Desde que me uní a FixNow gano un 40% más"</em>
+        </div>
+      </div>
+      <div class="pro-card">
+        <div class="pro-avatar" style="background:#f59e0b;">AR</div>
+        <div class="pro-info">
+          <strong>Ana R. — Fontanera</strong>
+          <span>⭐⭐⭐⭐⭐ 89 trabajos</span>
+          <em>"Trabajo cuando quiero y con quien quiero"</em>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Fix<span>Now</span></a>
+        <p>La plataforma que conecta profesionales con personas que los necesitan.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <strong>Servicios</strong>
+          <a href="#">Electricista</a>
+          <a href="#">Fontanero</a>
+          <a href="#">Constructor</a>
+          <a href="#">Informático</a>
+        </div>
+        <div>
+          <strong>Empresa</strong>
+          <a href="#">Sobre nosotros</a>
+          <a href="#">Blog</a>
+          <a href="#">Contacto</a>
+        </div>
+        <div>
+          <strong>Legal</strong>
+          <a href="#">Privacidad</a>
+          <a href="#">Términos de uso</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 FixNow. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buscar profesionales — FixNow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a href="../index.html" class="logo">Fix<span>Now</span></a>
+    <div class="nav-links">
+      <a href="servicios.html">Servicios</a>
+      <a href="como-funciona.html">Cómo funciona</a>
+      <a href="profesionales.html">Soy profesional</a>
+    </div>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-ghost">Entrar</a>
+      <a href="registro.html" class="btn-primary">Empieza gratis</a>
+    </div>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </nav>
+
+  <div class="page-hero">
+    <div class="section-label">RESULTADOS</div>
+    <h1>Profesionales disponibles</h1>
+    <p>Selecciona el experto que mejor se adapte a tu necesidad</p>
+  </div>
+
+  <div class="page-content">
+    <!-- Filtros -->
+    <div style="display:flex; gap:0.75rem; margin-bottom:2rem; flex-wrap:wrap;">
+      <select style="padding:0.5rem 1rem; border:1.5px solid var(--gray-200); border-radius:8px; font-family:'DM Sans',sans-serif; cursor:pointer;">
+        <option>Todos los servicios</option>
+        <option>⚡ Electricista</option>
+        <option>🔧 Fontanero</option>
+        <option>🏗️ Constructor</option>
+        <option>💻 Informático</option>
+        <option>🎨 Pintor</option>
+        <option>🔒 Cerrajero</option>
+      </select>
+      <select style="padding:0.5rem 1rem; border:1.5px solid var(--gray-200); border-radius:8px; font-family:'DM Sans',sans-serif; cursor:pointer;">
+        <option>Mejor valorados</option>
+        <option>Precio: menor a mayor</option>
+        <option>Más cercano</option>
+        <option>Disponible ahora</option>
+      </select>
+      <select style="padding:0.5rem 1rem; border:1.5px solid var(--gray-200); border-radius:8px; font-family:'DM Sans',sans-serif; cursor:pointer;">
+        <option>Cualquier precio</option>
+        <option>Hasta 30€/h</option>
+        <option>30€ - 50€/h</option>
+        <option>Más de 50€/h</option>
+      </select>
+    </div>
+
+    <div class="pros-grid">
+      <!-- Profesional 1 -->
+      <div class="pro-listing-card">
+        <div class="pro-listing-header">
+          <div class="pro-listing-avatar">JM</div>
+          <div class="pro-listing-info">
+            <strong>José Martínez</strong>
+            <span>Electricista · Madrid</span>
+            <div class="pro-listing-rating">⭐ 4.9 · 127 trabajos</div>
+          </div>
+        </div>
+        <div class="pro-listing-tags">
+          <span class="tag">Instalaciones</span>
+          <span class="tag">Averías</span>
+          <span class="tag">Domotica</span>
+        </div>
+        <p style="font-size:0.88rem; color:var(--gray-500); margin-bottom:1rem;">"Electricista certificado con 12 años de experiencia. Respuesta en menos de 2 horas."</p>
+        <div class="pro-listing-footer">
+          <span class="pro-listing-price">35€/hora</span>
+          <a href="perfil-pro.html" class="btn-sm">Ver perfil</a>
+        </div>
+      </div>
+
+      <!-- Profesional 2 -->
+      <div class="pro-listing-card">
+        <div class="pro-listing-header">
+          <div class="pro-listing-avatar" style="background:#8b5cf6;">AR</div>
+          <div class="pro-listing-info">
+            <strong>Ana Rodríguez</strong>
+            <span>Fontanera · Madrid</span>
+            <div class="pro-listing-rating">⭐ 5.0 · 89 trabajos</div>
+          </div>
+        </div>
+        <div class="pro-listing-tags">
+          <span class="tag">Fugas</span>
+          <span class="tag">Calderas</span>
+          <span class="tag">Urgencias 24h</span>
+        </div>
+        <p style="font-size:0.88rem; color:var(--gray-500); margin-bottom:1rem;">"Disponible los 7 días de la semana. Presupuesto sin compromiso."</p>
+        <div class="pro-listing-footer">
+          <span class="pro-listing-price">40€/hora</span>
+          <a href="perfil-pro.html" class="btn-sm">Ver perfil</a>
+        </div>
+      </div>
+
+      <!-- Profesional 3 -->
+      <div class="pro-listing-card">
+        <div class="pro-listing-header">
+          <div class="pro-listing-avatar" style="background:#10b981;">CL</div>
+          <div class="pro-listing-info">
+            <strong>Carlos López</strong>
+            <span>Informático · Madrid</span>
+            <div class="pro-listing-rating">⭐ 4.8 · 203 trabajos</div>
+          </div>
+        </div>
+        <div class="pro-listing-tags">
+          <span class="tag">Reparación PC</span>
+          <span class="tag">Virus</span>
+          <span class="tag">Redes</span>
+        </div>
+        <p style="font-size:0.88rem; color:var(--gray-500); margin-bottom:1rem;">"Técnico con 8 años de experiencia. También asistencia remota."</p>
+        <div class="pro-listing-footer">
+          <span class="pro-listing-price">45€/hora</span>
+          <a href="perfil-pro.html" class="btn-sm">Ver perfil</a>
+        </div>
+      </div>
+
+      <!-- Profesional 4 -->
+      <div class="pro-listing-card">
+        <div class="pro-listing-header">
+          <div class="pro-listing-avatar" style="background:#f59e0b;">MG</div>
+          <div class="pro-listing-info">
+            <strong>Miguel García</strong>
+            <span>Constructor · Madrid</span>
+            <div class="pro-listing-rating">⭐ 4.7 · 54 trabajos</div>
+          </div>
+        </div>
+        <div class="pro-listing-tags">
+          <span class="tag">Reformas</span>
+          <span class="tag">Albañilería</span>
+          <span class="tag">Pladur</span>
+        </div>
+        <p style="font-size:0.88rem; color:var(--gray-500); margin-bottom:1rem;">"Especialista en reformas integrales y trabajos de albañilería."</p>
+        <div class="pro-listing-footer">
+          <span class="pro-listing-price">30€/hora</span>
+          <a href="perfil-pro.html" class="btn-sm">Ver perfil</a>
+        </div>
+      </div>
+
+      <!-- Profesional 5 -->
+      <div class="pro-listing-card">
+        <div class="pro-listing-header">
+          <div class="pro-listing-avatar" style="background:#ef4444;">LF</div>
+          <div class="pro-listing-info">
+            <strong>Laura Fernández</strong>
+            <span>Pintora · Madrid</span>
+            <div class="pro-listing-rating">⭐ 4.9 · 78 trabajos</div>
+          </div>
+        </div>
+        <div class="pro-listing-tags">
+          <span class="tag">Interiores</span>
+          <span class="tag">Gotelé</span>
+          <span class="tag">Decoración</span>
+        </div>
+        <p style="font-size:0.88rem; color:var(--gray-500); margin-bottom:1rem;">"Pintora profesional con gran atención al detalle y materiales de calidad."</p>
+        <div class="pro-listing-footer">
+          <span class="pro-listing-price">25€/hora</span>
+          <a href="perfil-pro.html" class="btn-sm">Ver perfil</a>
+        </div>
+      </div>
+
+      <!-- Profesional 6 -->
+      <div class="pro-listing-card">
+        <div class="pro-listing-header">
+          <div class="pro-listing-avatar" style="background:#6366f1;">RS</div>
+          <div class="pro-listing-info">
+            <strong>Roberto Sánchez</strong>
+            <span>Cerrajero · Madrid</span>
+            <div class="pro-listing-rating">⭐ 5.0 · 312 trabajos</div>
+          </div>
+        </div>
+        <div class="pro-listing-tags">
+          <span class="tag">Apertura 24h</span>
+          <span class="tag">Cambio cerradura</span>
+          <span class="tag">Urgencias</span>
+        </div>
+        <p style="font-size:0.88rem; color:var(--gray-500); margin-bottom:1rem;">"Cerrajero de emergencias. Disponible las 24 horas los 365 días del año."</p>
+        <div class="pro-listing-footer">
+          <span class="pro-listing-price">Desde 50€</span>
+          <a href="perfil-pro.html" class="btn-sm">Ver perfil</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
